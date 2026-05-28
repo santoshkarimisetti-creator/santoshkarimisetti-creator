@@ -14,7 +14,7 @@
 
 ## 📱 About Me
 
-I'm a **Final Year CSE student** at **GMR Institute of Technology** with a passion for building AI-integrated full-stack applications. Currently interning at **DataPro Computers Pvt Ltd** (June 2025), where I'm crafting intelligent solutions that merge frontend creativity with backend robustness.
+I'm a **Final Year CSE student** at **GMR Institute of Technology** with a passion for building AI-integrated full-stack applications. I'm dedicated to crafting intelligent solutions that merge frontend creativity with backend robustness, and continuously expanding my expertise in modern technologies.
 
 ### 🎯 Quick Facts About Me:
 - 🚀 Building scalable web and AI applications with modern tech stacks
@@ -93,12 +93,11 @@ I'm a **Final Year CSE student** at **GMR Institute of Technology** with a passi
 
 ---
 
-## 💼 Experience
+## 💼 What I'm Working On
 
-**Intern - DataPro Computers Pvt Ltd** (June 2025)
-- Developing AI-integrated solutions
-- Contributing to full-stack development projects
-- Building real-world applications with cutting-edge technologies
+- 🔧 Building real-world projects and applications
+- 📚 Deepening my knowledge in AI and Full-Stack Development
+- 🌟 Contributing to open-source and personal projects
 
 ---
 
